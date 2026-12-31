@@ -18,11 +18,10 @@ Features:
 - **Cost tracking** — per-query + aggregate $-tracking; budgets + alerts
 - **Fallback** — if provider A fails, automatically try B, C, D
 - **Notifications + limits** — stop runaway costs before they compound
-- **Cloud version** available at <https://app.manifest.build> + self-hostable
+- **Self-hosted** — runs on your own machine or server
 
 - Upstream repo: <https://github.com/mnfst/manifest>
 - Website: <https://manifest.build>
-- Cloud: <https://app.manifest.build>
 - Discord: <https://discord.gg/FepAked3W7>
 - Docker Hub: <https://hub.docker.com/r/manifestdotbuild/manifest>
 
@@ -42,7 +41,6 @@ Features:
 | Single VM          | **Docker (`manifestdotbuild/manifest`)**                              | **Upstream-recommended**                                                           |
 | Single VM          | Node.js from source                                                           | For dev                                                                                    |
 | Kubernetes         | Community manifests                                                                            | Small; Deployment + Service                                                                                 |
-| Managed            | **app.manifest.build** (cloud)                                                                              | Upstream-hosted                                                                                                         |
 | Raspberry Pi       | Fine (it's a router, not a model runner)                                                                                   |                                                                                                                                   |
 
 ## Inputs to collect
@@ -128,7 +126,6 @@ Cost-tracking history is valuable for audit but not mission-critical.
 - **Comparison to LiteLLM**: LiteLLM is an SDK/proxy library — more of a "call N providers with unified SDK" tool, slightly different focus than Manifest's cost-router framing.
 - **Comparison to Helicone / LangSmith / Langfuse**: those are observability/monitoring proxies; Manifest is specifically a cost-router. Some overlap in dashboard features.
 - **Agent frameworks** (LangChain, Autogen, CrewAI, LangGraph) work with Manifest by pointing at its OpenAI endpoint.
-- **Cloud vs self-hosted**: cloud is turnkey but keys live at Manifest's servers. Self-host for privacy-sensitive / compliance cases.
 - **License**: check repo LICENSE file — specific license.
 - **Alternatives worth knowing:**
   - **OpenRouter** — marketplace router; unified billing
@@ -148,7 +145,6 @@ Cost-tracking history is valuable for audit but not mission-critical.
 
 - Repo: <https://github.com/mnfst/manifest>
 - Website: <https://manifest.build>
-- Cloud: <https://app.manifest.build>
 - Discord: <https://discord.gg/FepAked3W7>
 - Docker Hub: <https://hub.docker.com/r/manifestdotbuild/manifest>
 - Releases: <https://github.com/mnfst/manifest/releases>
